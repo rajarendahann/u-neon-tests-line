@@ -1,0 +1,1 @@
+Tests? In this economy? I rely entirely on hopeful thinking and the staging server's sheer anxiety to catch bugs.
